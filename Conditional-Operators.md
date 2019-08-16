@@ -1,5 +1,5 @@
 # What would be the output of the following programs:
-## Question 1:
+## Program 1:
 ```javascript
 main(){
   var a = 300,
@@ -11,7 +11,7 @@ main(){
 }
 main();
 ```
-## Question 2:
+## Program 2:
 ```javascript
 main(){
   var a = 500,
@@ -24,7 +24,7 @@ main(){
 
 main();
 ```
-## Question 3:
+## Program 3:
 ```javascript
 function main(){
   var x = 10,
@@ -34,7 +34,7 @@ function main(){
 }
 main();
 ```
-## Question 4:
+## Program 4:
 ```javascript
 function main(){
   var x = 3,
@@ -45,7 +45,7 @@ function main(){
 }
 main();
 ```
-## Question 5:
+## Program 5:
 ```javascript
 function main(){
   var x = 3;
@@ -55,7 +55,7 @@ function main(){
 }
 main();
 ```
-## Question 6:
+## Program 6:
 ```javascript
 function main(){
   var x = 3,
@@ -68,7 +68,7 @@ function main(){
 
 main();
 ```
-## Question 7:
+## Program 7:
 ```javascript
 function main(){
   var k = 35;
@@ -76,7 +76,7 @@ function main(){
 }
 main();
 ```
-## Question 8:
+## Program 8:
 ```javascript
 function main(){
   var i = 65;
@@ -86,7 +86,7 @@ function main(){
 }
 main();
 ```
-## Question 9:
+## Program 9:
 ```javascript
 function main(){
   var a = 5,
@@ -98,7 +98,7 @@ function main(){
 }
 main();
 ```
-## Question 10:
+## Program 10:
 ```javascript
 function main(){
   var x = 15;
