@@ -106,3 +106,95 @@ function main(){
 }
 main();
 ```
+# Point out the errors, if any, in the following programs:
+## Program 1:
+```javascript
+main(){
+var a = 12.25, b = 12.52 ;
+if ( a = b )
+console.log ( "\na and b are equal" ) ;
+}
+main();
+```
+## Program 2:
+```javascript
+main(){
+var j = 10, k = 12 ;
+if ( k >= j )
+{
+{
+k = j ;
+j = k ;
+}
+}
+}
+main();
+```
+## Program 3:
+```javascript
+main(){
+if ( 'X' < 'x' )
+console.log ( "\nascii value of X is smaller than that of x" ) ;
+}
+main();
+```
+## Program 4:
+```javascript
+main(){
+var x = 10 ;
+if ( x >= 2 ) then
+console.log ( x ) ;
+}
+main();
+```
+## Program 5:
+```javascript
+main(){
+var x = 10 ;
+if x >= 2
+console.log ( x ) ;
+}
+main();
+```
+## Program 6:
+```javascript
+main(){
+var x = 10, y = 15 ;
+if ( x % 2 = y % 3 )
+console.log ( "\nCarpathians" ) ;
+}
+main();
+```
+## Program 7:
+```javascript
+main(){
+var x = 30 , y = 40 ;
+if ( x == y )
+console.log( "x is equal to y" ) ;
+elseif ( x > y )
+console.log( "x is greater than y" ) ;
+elseif ( x < y )
+console.log( "x is less than y" ) ;
+}
+main();
+```
+## Program 8:
+```javascript
+main(){
+var x = 10 ;
+if ( x >= 2 ) then
+console.log (x) ;
+}
+main();
+```
+## Program 9:
+```javascript
+main(){
+var a, b ;
+scanf (a, b) ;
+if ( a > b ) ;
+console.log ( "This is a game" ) ;
+else
+console.log ( "You have to play it" ) ;
+}
+```
