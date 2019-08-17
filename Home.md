@@ -92,7 +92,7 @@ Write a JavaScript code,
 
 - to detect browser using conditional statements.
 
-- to use confirm message box with conditional statements.
+- to use prompt message box with conditional statements.
 
 - to display grade for a student according to marks:
 
