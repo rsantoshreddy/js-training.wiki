@@ -1,6 +1,7 @@
 # What would be the output of the following programs:
+// What would be the output of the following program 1:s:
 
-1. Program
+Program 1:
 ```javascript
 function main( )
 {
@@ -13,7 +14,7 @@ j = j + 1 ;
 }
 ```
 
-1. Program
+Program 2:
 ```javascript
 function main( )
 {
@@ -26,7 +27,7 @@ i++ ;
 }
 ```
 
-1. Program
+Program 3:
 ```javascript
 function main( )
 {
@@ -39,7 +40,7 @@ j = j + 1 ;
 }
 ```
 
-1. Program
+Program 4:
 ```javascript
 function main( )
 {
@@ -52,7 +53,7 @@ console.log( x ) ;
 }
 ```
 
-1. Program
+Program 5:
 ```javascript
 function main( )
 {
@@ -64,7 +65,7 @@ console.log( x ) ;
 (f)
 ```
 
-1. Program
+Program 6:
 ```javascript
 function main( )
 {
@@ -75,7 +76,7 @@ console.log( x, y, z ) ;
 }
 ```
 
-1. Program
+Program 7:
 ```javascript
 function main( )
 {
@@ -85,7 +86,7 @@ console.log( x, y, z ) ;
 }
 ```
 
-1. Program
+Program 8:
 ```javascript
 function main( )
 {
@@ -94,7 +95,7 @@ console.log( "\nmalyalam is a palindrome" ) ;
 }
 ```
 
-1. Program
+Program 9:
 ```javascript
 function main( )
 {
@@ -104,7 +105,7 @@ console.log( "\nA computer buff!" ) ;
 }
 ```
 
-1. Program
+Program 10:
 ```javascript
 function main( )
 {
@@ -117,7 +118,7 @@ i = i + 1 ;
 }
 ```
 
-1. Program
+Program 11:
 ```javascript
 function main( )
 {
@@ -130,7 +131,7 @@ x = x – 0.1 ;
 }
 ```
 
-1. Program
+Program 12:
 ```javascript
 function main( )
 {
@@ -140,7 +141,7 @@ console.log( "\nIn while loop" ) ;
 ```
 
 
-1. Program
+Program 13:
 ```javascript
 function main( )
 {
@@ -157,7 +158,7 @@ console.log( x, y ) ;
 }
 ```
 
-1. Program
+Program 14:
 ```javascript
 function main( )
 {
