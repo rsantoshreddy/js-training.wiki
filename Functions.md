@@ -74,3 +74,26 @@ function from main( ) and print the results in main( ).
 subjects and returns the average and percentage of these
 marks. Call this function from main( ) and print the results in
 main( ).
+
+1. A 5-digit positive integer is entered through the keyboard,
+write a function to calculate sum of digits of the 5-digit
+number:
+(1) Without using recursion
+(2) Using recursion
+
+1. A positive integer is entered through the keyboard, write a
+program to obtain the prime factors of the number. Modify the
+function suitably to obtain the prime factors recursively.
+1. Write a recursive function to obtain the first 25 numbers of a
+Fibonacci sequence. In a Fibonacci sequence the sum of two
+successive terms gives the third term. Following are the first
+few terms of the Fibonacci sequence:
+1 1 2 3 5 8 13 21 34 55 89...
+
+1. A positive integer is entered through the keyboard, write a
+function to find the binary equivalent of this number using
+recursion.
+
+1. Write a recursive function to obtain the running sum of first
+25 natural numbers.
+
